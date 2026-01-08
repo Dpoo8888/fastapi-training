@@ -1,0 +1,4 @@
+uvicorn app.main:app --reload        
+
+# Kill tất cả Python processes
+>> taskkill /F /IM python.exe
